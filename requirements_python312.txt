@@ -1,6 +1,6 @@
 pandas==2.2.2
 numpy==1.26.4
-streamlit==1.35.0
+streamlit==1.54.0
 prefect==2.14.20
 pydantic==2.7.1
 neo4j==5.19.0
